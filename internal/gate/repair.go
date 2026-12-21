@@ -6,9 +6,9 @@ import (
 	"os"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/archive"
-	"github.com/posit-dev/velocirepo/internal/check"
-	"github.com/posit-dev/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/archive"
+	"github.com/jeroenjanssens/velocirepo/internal/check"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
 )
 
 // Re-fetching GitHub traffic and PyPI is only possible while the APIs still

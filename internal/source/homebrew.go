@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
 )
 
 type Homebrew struct {

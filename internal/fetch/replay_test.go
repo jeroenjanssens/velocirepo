@@ -15,10 +15,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/archive"
-	"github.com/posit-dev/velocirepo/internal/config"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/archive"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // routeTo sends every request to srv, so sources keep their real API URLs,

@@ -15,11 +15,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/check"
-	"github.com/posit-dev/velocirepo/internal/config"
-	"github.com/posit-dev/velocirepo/internal/fetch"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/check"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // world is a data repository with a remote, and a fake GitHub.

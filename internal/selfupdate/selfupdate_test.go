@@ -211,7 +211,7 @@ func TestRun_GoInstall(t *testing.T) {
 	if err != nil {
 		t.Fatalf("unexpected error: %v", err)
 	}
-	if !strings.Contains(buf.String(), "go install github.com/posit-dev/velocirepo/cmd/velocirepo@latest") {
+	if !strings.Contains(buf.String(), "go install github.com/jeroenjanssens/velocirepo/cmd/velocirepo@latest") {
 		t.Errorf("expected go install command, got: %s", buf.String())
 	}
 }

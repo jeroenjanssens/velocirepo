@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 func TestValidateData_Clean(t *testing.T) {

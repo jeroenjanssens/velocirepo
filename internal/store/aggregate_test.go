@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 // storeLaterRecord stores a record for a day after the period under test. A

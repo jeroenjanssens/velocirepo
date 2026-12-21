@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 func TestRewriteProjectID(t *testing.T) {

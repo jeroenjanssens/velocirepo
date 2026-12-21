@@ -3,8 +3,8 @@ package fetch
 import (
 	"net/http"
 
-	"github.com/posit-dev/velocirepo/internal/archive"
-	"github.com/posit-dev/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/archive"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
 )
 
 // AttachArchive makes a fetch run record its archive in w: the responses of

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 // An interrupted write leaves its temp file behind. Leftovers from older

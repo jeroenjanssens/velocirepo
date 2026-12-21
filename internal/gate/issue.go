@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/check"
+	"github.com/jeroenjanssens/velocirepo/internal/check"
 )
 
 // HealthLabel marks the tracking issue.

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"path/filepath"
 
-	"github.com/posit-dev/velocirepo/internal/archive"
-	"github.com/posit-dev/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/archive"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
 	"github.com/spf13/cobra"
 )
 

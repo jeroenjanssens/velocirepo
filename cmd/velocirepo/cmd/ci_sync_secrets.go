@@ -12,8 +12,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/auth"
-	"github.com/posit-dev/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/auth"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
 	"github.com/spf13/cobra"
 	"golang.org/x/crypto/nacl/box"
 )

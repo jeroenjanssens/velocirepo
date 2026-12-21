@@ -22,7 +22,7 @@ details: |-
   YouTube: YouTube totals are lifetime values as of each fetch: they can't tell how many views a video had before collection began.
 
   Collected nightly.
-origin: https://github.com/posit-dev/velocirepo
+origin: https://github.com/jeroenjanssens/velocirepo
 version:
   date: "2026-01-03"
 tables:

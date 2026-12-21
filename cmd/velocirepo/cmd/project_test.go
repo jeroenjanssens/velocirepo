@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // currentSchemaVersion is the on-disk .schema-version contents for the latest

@@ -6,9 +6,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // dayEndMargin is how long after a day has ended in its time zone it's

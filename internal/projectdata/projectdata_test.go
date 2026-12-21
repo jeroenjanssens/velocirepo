@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/config"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // firstSourceDir returns the first name returned by config.SourceDirNames so

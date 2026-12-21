@@ -8,10 +8,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/config"
-	"github.com/posit-dev/velocirepo/internal/fetch"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 var now = time.Date(2026, 10, 21, 9, 30, 0, 0, time.UTC)

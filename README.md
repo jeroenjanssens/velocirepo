@@ -34,7 +34,7 @@ Supported sources:
 
 ```bash
 # Install
-brew install posit-dev/tap/velocirepo
+brew install jeroenjanssens/tap/velocirepo
 
 # Initialize config (auto-detects sources)
 velocirepo init
@@ -48,19 +48,19 @@ velocirepo query "SELECT project, SUM(value) AS stars FROM metrics WHERE metric 
 
 ## Documentation
 
-Full documentation is available at **[posit-dev.github.io/velocirepo](https://posit-dev.github.io/velocirepo)**:
+Full documentation is available at **[velocirepo.jeroenjanssens.com](https://velocirepo.jeroenjanssens.com)**:
 
-- [Installation](https://posit-dev.github.io/velocirepo/user-guide/installation.html) — GitHub Actions, Homebrew, uv, Go, and more
-- [Configuration](https://posit-dev.github.io/velocirepo/user-guide/configuration.html) — set up `velocirepo.toml` and authentication
-- [Data Storage](https://posit-dev.github.io/velocirepo/user-guide/data-storage.html) — how metrics, events, and content are stored
-- [Querying Data](https://posit-dev.github.io/velocirepo/user-guide/querying.html) — SQL queries with examples
-- [Exporting](https://posit-dev.github.io/velocirepo/user-guide/exporting.html) — Parquet, CSV and DuckDB export and tool integrations
-- [Data Dictionary](https://posit-dev.github.io/velocirepo/user-guide/data-dict.html) — a data-dict.yaml of the export, for agents and people
-- [Indicators](https://posit-dev.github.io/velocirepo/user-guide/indicators.html) — growth rate and trend computation
-- [Badges](https://posit-dev.github.io/velocirepo/user-guide/badges.html) — generate SVG badges
-- [Views](https://posit-dev.github.io/velocirepo/user-guide/views.html) — dashboards and reports
-- [MCP Server](https://posit-dev.github.io/velocirepo/user-guide/mcp-server.html) — AI assistant integration
-- [CLI Reference](https://posit-dev.github.io/velocirepo/reference/cli/) — all commands
+- [Installation](https://velocirepo.jeroenjanssens.com/user-guide/installation.html) — GitHub Actions, Homebrew, uv, Go, and more
+- [Configuration](https://velocirepo.jeroenjanssens.com/user-guide/configuration.html) — set up `velocirepo.toml` and authentication
+- [Data Storage](https://velocirepo.jeroenjanssens.com/user-guide/data-storage.html) — how metrics, events, and content are stored
+- [Querying Data](https://velocirepo.jeroenjanssens.com/user-guide/querying.html) — SQL queries with examples
+- [Exporting](https://velocirepo.jeroenjanssens.com/user-guide/exporting.html) — Parquet, CSV and DuckDB export and tool integrations
+- [Data Dictionary](https://velocirepo.jeroenjanssens.com/user-guide/data-dict.html) — a data-dict.yaml of the export, for agents and people
+- [Indicators](https://velocirepo.jeroenjanssens.com/user-guide/indicators.html) — growth rate and trend computation
+- [Badges](https://velocirepo.jeroenjanssens.com/user-guide/badges.html) — generate SVG badges
+- [Views](https://velocirepo.jeroenjanssens.com/user-guide/views.html) — dashboards and reports
+- [MCP Server](https://velocirepo.jeroenjanssens.com/user-guide/mcp-server.html) — AI assistant integration
+- [CLI Reference](https://velocirepo.jeroenjanssens.com/reference/cli/) — all commands
 
 ## License
 

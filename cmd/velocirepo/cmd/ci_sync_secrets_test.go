@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/auth"
+	"github.com/jeroenjanssens/velocirepo/internal/auth"
 	"golang.org/x/crypto/curve25519"
 	"golang.org/x/crypto/nacl/box"
 )

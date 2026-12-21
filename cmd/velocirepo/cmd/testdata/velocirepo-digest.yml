@@ -15,6 +15,6 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - uses: posit-dev/velocirepo@v1
+      - uses: jeroenjanssens/velocirepo@v1
         with:
           mode: digest

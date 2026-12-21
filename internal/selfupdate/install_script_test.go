@@ -106,7 +106,7 @@ func startFakeReleaseServer(t *testing.T, artifact []byte, sha256hex string, wro
 			return
 		}
 
-		base := "/posit-dev/velocirepo/releases/download/v" + version + "/"
+		base := "/jeroenjanssens/velocirepo/releases/download/v" + version + "/"
 		name := strings.TrimPrefix(r.URL.Path, base)
 
 		if name == "SHA256SUMS" {

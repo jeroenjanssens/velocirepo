@@ -5,7 +5,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/check"
+	"github.com/jeroenjanssens/velocirepo/internal/check"
 )
 
 // report writes the job summary and an annotation for every new finding.

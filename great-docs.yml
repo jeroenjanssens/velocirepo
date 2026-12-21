@@ -1,7 +1,7 @@
 project_type: go
 pypi: "https://pypi.org/project/velocirepo/"
-repo: https://github.com/posit-dev/velocirepo
-site_url: https://posit-dev.github.io/velocirepo
+repo: https://github.com/jeroenjanssens/velocirepo
+site_url: https://velocirepo.jeroenjanssens.com
 github_style: widget
 seo:
   default_description: "Track your open-source project's pulse across package registries, GitHub, and the web."

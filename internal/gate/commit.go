@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
 )
 
 // dataMessage is the data commit's message: the run's date in UTC, the one

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/sourceinfo"
+	"github.com/jeroenjanssens/velocirepo/internal/sourceinfo"
 )
 
 // Every source declares its metadata, like the test that keeps badge presets

@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 func rec(target, metric, date string, v int64) source.Record {

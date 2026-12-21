@@ -9,7 +9,7 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
 )
 
 // renderTestWorkflow renders the legacy workflow template with the given

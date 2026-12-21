@@ -5,9 +5,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/posit-dev/velocirepo/internal/datadict"
-	"github.com/posit-dev/velocirepo/internal/store"
-	"github.com/posit-dev/velocirepo/internal/ui"
+	"github.com/jeroenjanssens/velocirepo/internal/datadict"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/ui"
 	"github.com/spf13/cobra"
 )
 

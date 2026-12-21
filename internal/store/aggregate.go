@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/sourceinfo"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/sourceinfo"
 )
 
 // SourceCategory returns the date-partitioned category ("metrics" or "events")

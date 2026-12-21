@@ -12,9 +12,9 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/config"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/version"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/version"
 	"github.com/spf13/cobra"
 )
 
@@ -59,7 +59,7 @@ jobs:
           # The history back to the last commit the gate checked.
           fetch-depth: 0
 
-      - uses: posit-dev/velocirepo@{{.Version}}
+      - uses: jeroenjanssens/velocirepo@{{.Version}}
         with:
           mode: gate
           github-token: ${{"{{"}} secrets.GH_TOKEN {{"}}"}}
@@ -98,7 +98,7 @@ jobs:
         with:
           sparse-checkout: .github/workflows
 
-      - uses: posit-dev/velocirepo@{{.Version}}
+      - uses: jeroenjanssens/velocirepo@{{.Version}}
         with:
           mode: check-heartbeat
           fetch-args: --workflow {{.Workflow}}
@@ -123,7 +123,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - uses: posit-dev/velocirepo@{{.Version}}
+      - uses: jeroenjanssens/velocirepo@{{.Version}}
         with:
           mode: digest
 `
@@ -153,7 +153,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - uses: posit-dev/velocirepo@{{.Version}}
+      - uses: jeroenjanssens/velocirepo@{{.Version}}
         with:
           github-token: ${{"{{"}} secrets.GH_TOKEN {{"}}"}}
 {{- if .NeedsPlausible}}

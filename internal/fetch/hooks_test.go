@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/config"
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 // The archive and replay hook into fetch without editing it: OnJob sees every

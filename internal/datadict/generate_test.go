@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/config"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/store"
-	"github.com/posit-dev/velocirepo/internal/testutil"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/testutil"
 )
 
 var updateGolden = flag.Bool("update", false, "update the golden files")

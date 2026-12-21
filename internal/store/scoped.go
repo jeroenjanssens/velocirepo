@@ -3,8 +3,8 @@ package store
 import (
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 // windowCovers reports whether a window holds a day (YYYY-MM-DD).

@@ -1,4 +1,4 @@
-module github.com/posit-dev/velocirepo
+module github.com/jeroenjanssens/velocirepo
 
 go 1.26.4
 
