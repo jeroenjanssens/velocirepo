@@ -10,8 +10,8 @@ import (
 	"syscall"
 	"time"
 
+	mcpinternal "github.com/jeroenjanssens/velocirepo/internal/mcp"
 	"github.com/mark3labs/mcp-go/server"
-	mcpinternal "github.com/posit-dev/velocirepo/internal/mcp"
 	"github.com/spf13/cobra"
 )
 

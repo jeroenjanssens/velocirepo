@@ -4,7 +4,7 @@ Posit's developer relations team tracks how its open source projects are doing: 
 
 | Project | What it is | Where it runs |
 |---|---|---|
-| [**velocirepo**](https://github.com/posit-dev/velocirepo) | The **tool**: a command-line program (written in Go) and a GitHub Action. It fetches metrics from APIs, stores them as plain files in a Git repository, checks that they're right, and exports them as a database with a description of the data. It knows nothing about Posit: anyone can use it for their own projects. | On GitHub Actions runners, and on laptops |
+| [**velocirepo**](https://github.com/jeroenjanssens/velocirepo) | The **tool**: a command-line program (written in Go) and a GitHub Action. It fetches metrics from APIs, stores them as plain files in a Git repository, checks that they're right, and exports them as a database with a description of the data. It knows nothing about Posit: anyone can use it for their own projects. | On GitHub Actions runners, and on laptops |
 | [**devrel-io**](https://github.com/posit-dev/devrel-io) | The **data**: a Git repository that holds the configuration (`velocirepo.toml`, which lists 466 projects and where to find their metrics) and every metric collected so far (`velocirepo/data/`, as JSON Lines files). velocirepo adds to it every night. | GitHub |
 | [**devrel-agent**](https://github.com/posit-dev/devrel-agent) | The **app**: a chat assistant (an R Shiny app built on [commons](https://github.com/posit-dev/commons)) that answers questions about the data, such as "how many CRAN downloads did dplyr have last month?". It reads a database that velocirepo exports from devrel-io, and asks an LLM to write the queries. | Posit Connect Cloud |
 
@@ -176,4 +176,4 @@ The exported database has eight tables:
 
 - The gate runs on devrel-io since 2026-10-22, reporting only; enforcing is planned from about 2026-11-05.
 - devrel-agent's Deploy workflow can't log in to Connect Cloud yet (`invalid_client`); until that's solved, the app on Connect Cloud is deployed by hand and runs an older version of the data.
-- More detail: velocirepo's user guide (<https://posit-dev.github.io/velocirepo>), and the plans in `docs/design/`: the [data dictionary](design/2026-10-data-dict.md), [devrel-agent's nightly deploy](design/2026-10-devrel-agent-deploy.md) and [the gate's rollout on devrel-io](design/2026-10-devrel-io-rollout.md).
+- More detail: velocirepo's user guide (<https://velocirepo.jeroenjanssens.com>), and the plans in `docs/design/`: the [data dictionary](design/2026-10-data-dict.md), [devrel-agent's nightly deploy](design/2026-10-devrel-agent-deploy.md) and [the gate's rollout on devrel-io](design/2026-10-devrel-io-rollout.md).

@@ -7,7 +7,7 @@ import (
 	"os"
 	"sort"
 
-	"github.com/posit-dev/velocirepo/internal/check"
+	"github.com/jeroenjanssens/velocirepo/internal/check"
 )
 
 // StateFile is the gate's state, next to the data directory.

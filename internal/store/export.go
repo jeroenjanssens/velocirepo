@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 // ExportTables are the tables an export writes, in this order.

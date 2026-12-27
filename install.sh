@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-REPO="posit-dev/velocirepo"
+REPO="jeroenjanssens/velocirepo"
 INSTALL_DIR="${INSTALL_DIR:-./bin}"
 # VELOCIREPO_BASE_URL can be overridden in tests to point at a local server.
 BASE_URL="${VELOCIREPO_BASE_URL:-https://github.com}"

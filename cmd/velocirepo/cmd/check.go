@@ -7,9 +7,9 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/check"
-	"github.com/posit-dev/velocirepo/internal/fetch"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/check"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 	"github.com/spf13/cobra"
 )
 

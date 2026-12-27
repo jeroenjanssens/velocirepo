@@ -6,8 +6,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 func isTotalMetric(metric string) bool {

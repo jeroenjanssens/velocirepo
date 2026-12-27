@@ -13,8 +13,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // Diff says which two versions of the data the diff checks compare.

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // check reads a past run from the fetch log, fails on its errors, and passes

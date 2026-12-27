@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"os"
 
-	"github.com/posit-dev/velocirepo/internal/check"
+	"github.com/jeroenjanssens/velocirepo/internal/check"
 )
 
 func writeReportJSON(path string, report check.Report) error {

@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/sourceinfo"
+	"github.com/jeroenjanssens/velocirepo/internal/sourceinfo"
 )
 
 const LatestSchemaVersion = 7

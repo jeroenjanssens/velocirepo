@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/posit-dev/velocirepo/internal/check"
+	"github.com/jeroenjanssens/velocirepo/internal/check"
 )
 
 // pushAttempts is how often a push is tried when others keep pushing.

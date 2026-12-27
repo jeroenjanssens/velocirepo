@@ -16,7 +16,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/version"
+	"github.com/jeroenjanssens/velocirepo/internal/version"
 )
 
 type InstallMethod int
@@ -86,7 +86,7 @@ func (u *Updater) Run(ctx context.Context, w io.Writer) error {
 	case MethodGoInstall:
 		fmt.Fprintf(w, "A new version of velocirepo is available: %s\n", latestClean)
 		fmt.Fprintf(w, "Installed via go install. To upgrade, run:\n")
-		fmt.Fprintf(w, "  go install github.com/posit-dev/velocirepo/cmd/velocirepo@latest\n")
+		fmt.Fprintf(w, "  go install github.com/jeroenjanssens/velocirepo/cmd/velocirepo@latest\n")
 		return nil
 	}
 
@@ -104,7 +104,7 @@ func (u *Updater) checkLatest(ctx context.Context) (string, error) {
 		client = http.DefaultClient
 	}
 
-	url := apiBase + "/repos/posit-dev/velocirepo/releases/latest"
+	url := apiBase + "/repos/jeroenjanssens/velocirepo/releases/latest"
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
 	if err != nil {
 		return "", err
@@ -135,10 +135,10 @@ func (u *Updater) selfUpdate(ctx context.Context, w io.Writer, newVersion string
 	goos := runtime.GOOS
 	goarch := runtime.GOARCH
 	if goos != "linux" && goos != "darwin" {
-		return fmt.Errorf("unsupported platform %s/%s; download from https://github.com/posit-dev/velocirepo/releases", goos, goarch)
+		return fmt.Errorf("unsupported platform %s/%s; download from https://github.com/jeroenjanssens/velocirepo/releases", goos, goarch)
 	}
 	if goarch != "amd64" && goarch != "arm64" {
-		return fmt.Errorf("unsupported platform %s/%s; download from https://github.com/posit-dev/velocirepo/releases", goos, goarch)
+		return fmt.Errorf("unsupported platform %s/%s; download from https://github.com/jeroenjanssens/velocirepo/releases", goos, goarch)
 	}
 
 	resolved, err := u.resolvedExePath()
@@ -157,8 +157,8 @@ func (u *Updater) selfUpdate(ctx context.Context, w io.Writer, newVersion string
 	}
 
 	artifact := fmt.Sprintf("velocirepo_%s_%s_%s.tar.gz", newVersion, goos, goarch)
-	tgzURL := fmt.Sprintf("%s/posit-dev/velocirepo/releases/download/v%s/%s", dlBase, newVersion, artifact)
-	sumsURL := fmt.Sprintf("%s/posit-dev/velocirepo/releases/download/v%s/SHA256SUMS", dlBase, newVersion)
+	tgzURL := fmt.Sprintf("%s/jeroenjanssens/velocirepo/releases/download/v%s/%s", dlBase, newVersion, artifact)
+	sumsURL := fmt.Sprintf("%s/jeroenjanssens/velocirepo/releases/download/v%s/SHA256SUMS", dlBase, newVersion)
 
 	tmpDir, err := os.MkdirTemp(filepath.Dir(resolved), ".velocirepo-update-*")
 	if err != nil {

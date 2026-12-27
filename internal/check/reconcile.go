@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/fetch"
-	"github.com/posit-dev/velocirepo/internal/reconcile"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/reconcile"
 )
 
 // suspiciousStored is how many stored items make a reference total of zero

@@ -12,7 +12,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
 )
 
 type Plausible struct {

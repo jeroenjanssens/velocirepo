@@ -18,7 +18,7 @@ jobs:
         with:
           sparse-checkout: .github/workflows
 
-      - uses: posit-dev/velocirepo@v1
+      - uses: jeroenjanssens/velocirepo@v1
         with:
           mode: check-heartbeat
           fetch-args: --workflow velocirepo.yml

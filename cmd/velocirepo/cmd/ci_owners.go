@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
 )
 
 const githubAPIURL = "https://api.github.com"

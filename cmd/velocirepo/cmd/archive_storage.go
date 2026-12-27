@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/archive"
-	"github.com/posit-dev/velocirepo/internal/fetch"
-	"github.com/posit-dev/velocirepo/internal/ui"
+	"github.com/jeroenjanssens/velocirepo/internal/archive"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/ui"
 	"github.com/spf13/cobra"
 )
 

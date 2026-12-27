@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
 )
 
 func TestRunningLine(t *testing.T) {

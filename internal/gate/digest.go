@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // DigestLabel marks the long-lived issue the weekly digest is posted on.

@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
 )
 
 // RSS reads an RSS 2.0 or Atom feed and maps each item to a ContentEntry. It

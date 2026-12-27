@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/dateutil"
+	"github.com/jeroenjanssens/velocirepo/internal/dateutil"
 )
 
 type LinkedIn struct {

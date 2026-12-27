@@ -48,7 +48,7 @@ func requireRecords(t *testing.T, records []Record, metric string) {
 
 func TestLiveGitHub(t *testing.T) {
 	token := liveSecret(t, "GITHUB_TOKEN")
-	g := &GitHubEvents{Client: liveClient(), Token: token, Repo: "posit-dev/velocirepo"}
+	g := &GitHubEvents{Client: liveClient(), Token: token, Repo: "jeroenjanssens/velocirepo"}
 	opts := liveWindow(30)
 	opts.Windows = map[string]Window{"stars": {End: opts.EndDate}}
 	if _, err := g.FetchEvents(context.Background(), opts); err != nil {
@@ -102,7 +102,7 @@ func TestLiveGitHubCommentPageLimit(t *testing.T) {
 
 func TestLiveGitHubTraffic(t *testing.T) {
 	token := liveSecret(t, "TRAFFIC_TOKEN")
-	records, err := (&GitHubTraffic{Client: liveClient(), Token: token, Repo: "posit-dev/velocirepo"}).Fetch(context.Background(), liveWindow(7))
+	records, err := (&GitHubTraffic{Client: liveClient(), Token: token, Repo: "jeroenjanssens/velocirepo"}).Fetch(context.Background(), liveWindow(7))
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -202,7 +202,7 @@ func TestLiveReferenceTotals(t *testing.T) {
 	from, through := time.Date(2026, 9, 1, 0, 0, 0, 0, time.UTC), time.Date(2026, 9, 30, 0, 0, 0, 0, time.UTC)
 	t.Run("github", func(t *testing.T) {
 		g := &GitHubEvents{Client: liveClient(), Token: liveSecret(t, "GITHUB_TOKEN")}
-		totals, err := g.ReferenceTotals(context.Background(), []string{"posit-dev/velocirepo", "tidyverse/ggplot2"})
+		totals, err := g.ReferenceTotals(context.Background(), []string{"jeroenjanssens/velocirepo", "tidyverse/ggplot2"})
 		if err != nil || len(totals) != 10 {
 			t.Fatalf("totals = %+v, %v", totals, err)
 		}

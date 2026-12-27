@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/gate"
-	"github.com/posit-dev/velocirepo/internal/ui"
+	"github.com/jeroenjanssens/velocirepo/internal/gate"
+	"github.com/jeroenjanssens/velocirepo/internal/ui"
 	"github.com/spf13/cobra"
 )
 

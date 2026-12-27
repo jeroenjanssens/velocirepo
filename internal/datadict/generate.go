@@ -8,14 +8,14 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/config"
-	"github.com/posit-dev/velocirepo/internal/source"
-	"github.com/posit-dev/velocirepo/internal/sourceinfo"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/sourceinfo"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // Origin is the code that produced the data.
-const Origin = "https://github.com/posit-dev/velocirepo"
+const Origin = "https://github.com/jeroenjanssens/velocirepo"
 
 // Options are what the dictionary describes besides the exported data.
 type Options struct {

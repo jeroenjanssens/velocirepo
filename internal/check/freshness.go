@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/posit-dev/velocirepo/internal/fetch"
+	"github.com/jeroenjanssens/velocirepo/internal/fetch"
 )
 
 // freshness reports targets whose watermark lags behind today (UTC) by more

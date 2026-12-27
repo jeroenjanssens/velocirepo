@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 func init() {

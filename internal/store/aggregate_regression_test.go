@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/posit-dev/velocirepo/internal/source"
+	"github.com/jeroenjanssens/velocirepo/internal/source"
 )
 
 // readProjectRecords returns every record stored for a metrics project,

@@ -81,12 +81,12 @@ runs:
           # answers with an error page instead, so that's retried, and the
           # API, with the workflow's token, is asked when it still fails.
           VERSION=$(curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -m 30 -o /dev/null -w '%{url_effective}' \
-            https://github.com/posit-dev/velocirepo/releases/latest | grep -o '[^/]*$' | sed 's/^v//') || VERSION=""
+            https://github.com/jeroenjanssens/velocirepo/releases/latest | grep -o '[^/]*$' | sed 's/^v//') || VERSION=""
           if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
             echo "::warning::The latest release's page didn't name a version; asking the API."
             VERSION=$(curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -m 30 \
               -H "Authorization: Bearer ${GH_TOKEN}" -H "Accept: application/vnd.github+json" \
-              https://api.github.com/repos/posit-dev/velocirepo/releases/latest \
+              https://api.github.com/repos/jeroenjanssens/velocirepo/releases/latest \
               | grep -o '"tag_name": *"[^"]*"' | grep -o 'v[0-9][^"]*' | sed 's/^v//') || VERSION=""
           fi
         else
@@ -102,8 +102,8 @@ runs:
         fi
 
         ARTIFACT="velocirepo_${VERSION}_linux_amd64.tar.gz"
-        URL="https://github.com/posit-dev/velocirepo/releases/download/v${VERSION}/${ARTIFACT}"
-        SUMS_URL="https://github.com/posit-dev/velocirepo/releases/download/v${VERSION}/SHA256SUMS"
+        URL="https://github.com/jeroenjanssens/velocirepo/releases/download/v${VERSION}/${ARTIFACT}"
+        SUMS_URL="https://github.com/jeroenjanssens/velocirepo/releases/download/v${VERSION}/SHA256SUMS"
 
         WORKDIR=$(mktemp -d)
         trap "rm -rf '$WORKDIR'" EXIT

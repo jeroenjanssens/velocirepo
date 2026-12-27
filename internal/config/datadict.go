@@ -5,8 +5,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/posit-dev/velocirepo/internal/sourceinfo"
-	"github.com/posit-dev/velocirepo/internal/store"
+	"github.com/jeroenjanssens/velocirepo/internal/sourceinfo"
+	"github.com/jeroenjanssens/velocirepo/internal/store"
 )
 
 // DataDictConfig is what an instance adds to the data dictionary that

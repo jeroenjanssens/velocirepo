@@ -1,7 +1,7 @@
 package cmd
 
 import (
-	"github.com/posit-dev/velocirepo/internal/selfupdate"
+	"github.com/jeroenjanssens/velocirepo/internal/selfupdate"
 	"github.com/spf13/cobra"
 )
 

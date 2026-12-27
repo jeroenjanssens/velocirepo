@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/posit-dev/velocirepo/internal/config"
+	"github.com/jeroenjanssens/velocirepo/internal/config"
 )
 
 // repo is a Git repository with a velocirepo data directory.
