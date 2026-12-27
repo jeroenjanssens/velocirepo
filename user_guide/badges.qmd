@@ -6,8 +6,8 @@ Generate shields.io-style SVG badges from your metrics data:
 
 ```bash
 velocirepo badge stars -o stars.svg
-velocirepo badge forks --project quarto -o forks.svg
-velocirepo badge downloads --project ggplot2 -o downloads.svg
+velocirepo badge forks --project duckdb -o forks.svg
+velocirepo badge downloads --project ruff -o downloads.svg
 ```
 
 ## Presets

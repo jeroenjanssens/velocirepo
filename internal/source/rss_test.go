@@ -317,7 +317,7 @@ func TestRSS20Mapping(t *testing.T) {
 // ALL entries — even those with only one occurrence.
 func TestRSSPluralExtensionCardinality(t *testing.T) {
 	const feed = `<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xmlns:vr="https://opensource.posit.co/ns/content">
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:vr="https://velocirepo.jeroenjanssens.com/ns/content">
   <entry>
     <id>https://example.com/one</id>
     <title>One</title>
@@ -531,5 +531,33 @@ func TestAtomExtensionSameLocalName(t *testing.T) {
 	}
 	if e.Extra["title"] != "Media Title" {
 		t.Errorf("media:title metadata = %#v", e.Extra["title"])
+	}
+}
+
+// TestRSSLegacyVRNamespace checks that the vr namespace feeds used before
+// velocirepo had its own is read as the same namespace: vr:type sets the type,
+// and its elements don't collide with those of the current namespace.
+func TestRSSLegacyVRNamespace(t *testing.T) {
+	const feed = `<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:vr="https://velocirepo.jeroenjanssens.com/ns/content" xmlns:old="https://opensource.posit.co/ns/content">
+  <entry>
+    <id>https://example.com/1</id>
+    <title>One</title>
+    <updated>2026-01-01T00:00:00Z</updated>
+    <old:type>event</old:type>
+    <vr:topic>Data</vr:topic>
+    <old:language>Go</old:language>
+  </entry>
+</feed>`
+
+	srv := serveFeed(t, feed)
+	r, _ := fetchOne(t, srv.URL)
+	e := r.ContentEntries()[0]
+
+	if e.Type != "event" {
+		t.Errorf("type = %q, want the legacy vr:type promoted", e.Type)
+	}
+	if e.Extra["topic"] != "Data" || e.Extra["language"] != "Go" {
+		t.Errorf("extra = %#v, want topic and language without a prefix", e.Extra)
 	}
 }

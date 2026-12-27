@@ -44,11 +44,11 @@ velocirepo query "
 ┌──────────────┬─────────────┬────────────┬─────────────┐
 │   project    │   metric    │    date    │ growth_rate │
 ├──────────────┼─────────────┼────────────┼─────────────┤
-│ py-shiny     │ daily_stars │ 2026-06-22 │ 0.114       │
-│ dplyr        │ daily_stars │ 2026-06-22 │ -0.182      │
-│ plotnine     │ daily_stars │ 2026-06-22 │ -0.488      │
-│ great-tables │ daily_stars │ 2026-06-22 │ -0.174      │
-│ ggsql        │ daily_stars │ 2026-06-22 │ -0.875      │
+│ duckdb       │ daily_stars │ 2026-06-22 │ 0.114       │
+│ ruff         │ daily_stars │ 2026-06-22 │ -0.182      │
+│ polars       │ daily_stars │ 2026-06-22 │ -0.488      │
+│ httpx        │ daily_stars │ 2026-06-22 │ -0.174      │
+│ velocirepo   │ daily_stars │ 2026-06-22 │ -0.875      │
 └──────────────┴─────────────┴────────────┴─────────────┘
 ```
 
@@ -62,7 +62,7 @@ velocirepo query "
   FROM indicators
   WHERE indicator = 'trend'
     AND metric = 'daily_downloads'
-    AND project = 'plotnine'
+    AND project = 'polars'
   ORDER BY date DESC
   LIMIT 5
 "
@@ -72,11 +72,11 @@ velocirepo query "
 ┌──────────┬─────────────────┬────────────┬───────────────┐
 │ project  │     metric      │    date    │ trend_per_day │
 ├──────────┼─────────────────┼────────────┼───────────────┤
-│ plotnine │ daily_downloads │ 2026-06-22 │ -140.39       │
-│ plotnine │ daily_downloads │ 2026-06-21 │ -60.35        │
-│ plotnine │ daily_downloads │ 2026-06-20 │ 135.05        │
-│ plotnine │ daily_downloads │ 2026-06-19 │ 186.6         │
-│ plotnine │ daily_downloads │ 2026-06-18 │ 112.38        │
+│ polars   │ daily_downloads │ 2026-06-22 │ -140.39       │
+│ polars   │ daily_downloads │ 2026-06-21 │ -60.35        │
+│ polars   │ daily_downloads │ 2026-06-20 │ 135.05        │
+│ polars   │ daily_downloads │ 2026-06-19 │ 186.6         │
+│ polars   │ daily_downloads │ 2026-06-18 │ 112.38        │
 └──────────┴─────────────────┴────────────┴───────────────┘
 ```
 

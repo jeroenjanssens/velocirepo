@@ -37,7 +37,5 @@ changelog:
 
 authors:
   - name: Jeroen Janssens
-    role: Head of Developer Relations
     github: jeroenjanssens
     homepage: https://jeroenjanssens.com
-    affiliation: Posit, PBC

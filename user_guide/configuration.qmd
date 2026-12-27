@@ -82,7 +82,7 @@ concatenate_on_day = 8
 # Archive the responses of data that can't be fetched again (on by default).
 archive = true
 # Assigned to (users) or mentioned in (teams) the tracking issue.
-owners = ["jeroenjanssens", "@posit-dev/devrel"]
+owners = ["jeroenjanssens", "@acme/oss"]
 
 # A Plausible site's time zone, for accounts without access to the Sites API.
 [settings.timezones]
@@ -96,15 +96,15 @@ See [Keeping the data right](reliability.qmd) for the gate, the archive and the 
 `velocirepo export --data-dict` writes a data dictionary of the export. Add what velocirepo can't know about your data to `velocirepo.toml`:
 
 ```toml
-[projects.shiny]
-github = "rstudio/shiny"
-# An old project id kept for its history: every target is also tracked by shiny-r.
-duplicate_of = "shiny-r"
+[projects.widgets]
+github = "acme/widgets"
+# An old project id kept for its history: every target is also tracked by widgets-r.
+duplicate_of = "widgets-r"
 
-[projects.tidyverse]
-cran = "tidyverse"
+[projects.acmeverse]
+cran = "acmeverse"
 # What the project is, for the dictionary's glossary.
-notes = "The tidyverse meta-package, not a rollup of all tidyverse packages."
+notes = "The acmeverse meta-package, not a rollup of all acmeverse packages."
 
 [data_dict]
 name = "acme-oss"
@@ -112,7 +112,7 @@ description = "Adoption and engagement of Acme's open source projects."
 
 # The project that keeps a target that more than one project tracks.
 [data_dict.keep.plausible]
-"shiny.posit.co" = "shiny-python"
+"widgets.acme.org" = "widgets-python"
 
 [[data_dict.notes]]
 tables = ["metrics"]

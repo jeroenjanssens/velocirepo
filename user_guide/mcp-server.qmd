@@ -102,7 +102,7 @@ traversals, and symlinks that escape the project directory are rejected.
 Once connected, you can ask things like:
 
 - "Which project got the most stars this month?"
-- "Show me PyPI download trends for plotnine over the last 6 months"
+- "Show me PyPI download trends for polars over the last 6 months"
 - "Fetch the latest metrics for all projects"
 - "Add a new project called 'my-lib' tracking pypi package my-lib and github owner/my-lib"
 - "Generate a stars badge for quarto"

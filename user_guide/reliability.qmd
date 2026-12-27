@@ -48,8 +48,8 @@ Held-back data is kept in `velocirepo/held-back/<source>/<project>/`, outside th
 
 Run the nightly workflow by hand to deal with held-back data yourself:
 
-- **`release: github/positron`** lands it regardless of its findings.
-- **`discard: github/positron`** deletes it, so it's fetched again where the API still has it.
+- **`release: github/duckdb`** lands it regardless of its findings.
+- **`discard: github/duckdb`** deletes it, so it's fetched again where the API still has it.
 
 ## Findings
 
@@ -118,13 +118,13 @@ velocirepo replay 20261021T093105Z-12345-1 --archive raw/
 
 ## Repairs
 
-Run the nightly workflow by hand with `repair: plausible/dplyr 2026-06-22..2026-10-16` to repair a range:
+Run the nightly workflow by hand with `repair: plausible/duckdb 2026-06-22..2026-10-16` to repair a range:
 
 - What the API still has is re-fetched: events, the star history, CRAN, Plausible, and traffic and PyPI while they're within the APIs' 14 and about 180 days.
 - What it doesn't is replayed from the archived runs of the range.
 - Snapshots are never re-fetched for a past range: that would store today's values on past dates.
 
-The repair's changes are reported as `diff.repaired`, and committed as "Repair plausible/dplyr 2026-06-22..2026-10-16" with a `Velocirepo-Repair:` trailer. A commit you make by hand with that trailer is treated the same way.
+The repair's changes are reported as `diff.repaired`, and committed as "Repair plausible/duckdb 2026-06-22..2026-10-16" with a `Velocirepo-Repair:` trailer. A commit you make by hand with that trailer is treated the same way.
 
 ## When the nightly run doesn't run
 
