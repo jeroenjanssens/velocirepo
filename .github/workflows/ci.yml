@@ -47,3 +47,25 @@ jobs:
 
       - name: Test
         run: go test -race ./...
+
+  # The release builds a Windows binary for Scoop and the Windows wheel. Build
+  # it here too, the way the release does, so a change that breaks it shows up
+  # before a release. The tests don't run on Windows yet.
+  build-windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+
+      - name: Build
+        env:
+          CGO_ENABLED: '1'
+        run: |
+          go build -trimpath -o velocirepo.exe ./cmd/velocirepo
+          ./velocirepo.exe version
