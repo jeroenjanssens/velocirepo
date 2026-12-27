@@ -33,11 +33,11 @@ velocirepo query "
 ┌──────────────────┬────────────┬───────┐
 │     project      │    date    │ stars │
 ├──────────────────┼────────────┼───────┤
-│ ggsql            │ 2026-06-22 │ 1     │
-│ gt               │ 2026-06-22 │ 1     │
-│ images-workbench │ 2026-06-22 │ 1     │
-│ rmarkdown        │ 2026-06-22 │ 1     │
-│ pointblank       │ 2026-06-22 │ 1     │
+│ duckdb           │ 2026-06-22 │ 1     │
+│ ruff             │ 2026-06-22 │ 1     │
+│ polars           │ 2026-06-22 │ 1     │
+│ httpx            │ 2026-06-22 │ 1     │
+│ velocirepo       │ 2026-06-22 │ 1     │
 └──────────────────┴────────────┴───────┘
 ```
 
@@ -105,11 +105,11 @@ velocirepo query "
 ┌───────────────────┬─────────┬─────────────────┬────────────┬─────────┐
 │      project      │ source  │     metric      │    date    │  value  │
 ├───────────────────┼─────────┼─────────────────┼────────────┼─────────┤
-│ shiny-r           │ openvsx │ total_downloads │ 2026-06-22 │ 2404755 │
-│ shiny-r           │ openvsx │ rating          │ 2026-06-22 │ 5       │
-│ shiny-r           │ openvsx │ reviews         │ 2026-06-22 │ 2       │
-│ pointblank-python │ pypi    │ daily_downloads │ 2026-06-22 │ 604     │
-│ orbital-r         │ cran    │ daily_downloads │ 2026-06-22 │ 37      │
+│ ruff              │ openvsx │ total_downloads │ 2026-06-22 │ 2404755 │
+│ ruff              │ openvsx │ rating          │ 2026-06-22 │ 5       │
+│ ruff              │ openvsx │ reviews         │ 2026-06-22 │ 2       │
+│ velocirepo        │ pypi    │ daily_downloads │ 2026-06-22 │ 604     │
+│ duckdb            │ cran    │ daily_downloads │ 2026-06-22 │ 37      │
 └───────────────────┴─────────┴─────────────────┴────────────┴─────────┘
 ```
 

@@ -13,8 +13,8 @@ All data is stored as JSONL files under `velocirepo/data/`. This entire director
 Sources like PyPI, CRAN, Homebrew, Plausible, OpenVSX, GitHub Traffic, YouTube, and LinkedIn store one JSON object per metric per day:
 
 ```json
-{"source":"pypi","metric":"daily_downloads","project_id":"plotnine","target":"plotnine","date":"2026-06-15","value":1523}
-{"source":"openvsx","metric":"total_downloads","project_id":"quarto","target":"quarto/quarto","date":"2026-06-15","value":1250000}
+{"source":"pypi","metric":"daily_downloads","project_id":"polars","target":"polars","date":"2026-06-15","value":1523}
+{"source":"openvsx","metric":"total_downloads","project_id":"ruff","target":"charliermarsh/ruff","date":"2026-06-15","value":1250000}
 ```
 
 Metric names are prefixed with `daily_` (for deltas — values that reset each day) or `total_` (for snapshots — cumulative totals at a point in time). Homebrew metrics use their own naming (`downloads_30d`, `downloads_365d`, etc.).
@@ -71,7 +71,7 @@ YouTube (videos), LinkedIn (posts), RSS (feed items) and GitHub (issues, pull re
 {"source":"youtube","target":"@Fireship","id":"ML3q7Ok4hJg","title":"God-Tier Developer Roadmap","published_at":"2024-03-15T16:00:00Z","duration":423,"tags":["programming","roadmap"]}
 ```
 
-LinkedIn writes post metadata to `velocirepo/data/content/linkedin/<project-id>/posts.jsonl`. Content is exposed as the `content` DuckDB view; filter by `source` to query source-specific entities.
+LinkedIn writes post metadata to `velocirepo/data/content/linkedin/<project-id>/posts.jsonl`. A feed sets the `type` of its entries with a `vr:type` element, such as `<vr:type>post</vr:type>`, in the namespace `xmlns:vr="https://velocirepo.jeroenjanssens.com/ns/content"`; velocirepo reads its other `vr:` elements into the entry's metadata. Feeds that use the older namespace `https://opensource.posit.co/ns/content` are read the same way. Content is exposed as the `content` DuckDB view; filter by `source` to query source-specific entities.
 
 ## Concatenation
 

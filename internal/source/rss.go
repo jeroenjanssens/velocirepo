@@ -241,7 +241,7 @@ func (e atomEntry) toFeedItem(plurals map[string]bool) feedItem {
 	// element flows through the generic walker into metadata.
 	var extras []xmlAny
 	for _, x := range e.Extra {
-		if x.XMLName.Local == "type" && x.XMLName.Space == vrNamespace {
+		if x.XMLName.Local == "type" && normalizeNamespace(x.XMLName.Space) == vrNamespace {
 			it.Type = strings.TrimSpace(x.Chardata)
 			continue
 		}
@@ -405,8 +405,15 @@ type xmlAny struct {
 	Children []xmlAny   `xml:",any"`
 }
 
+// vrNamespace is velocirepo's namespace for extension elements in a feed,
+// such as vr:type, which sets an entry's content type. legacyVRNamespace is
+// the URI feeds used before it, and is read the same way.
 const (
-	vrNamespace      = "https://opensource.posit.co/ns/content"
+	vrNamespace       = "https://velocirepo.jeroenjanssens.com/ns/content"
+	legacyVRNamespace = "https://opensource.posit.co/ns/content"
+)
+
+const (
 	itunesNamespace  = "http://www.itunes.com/dtds/podcast-1.0.dtd"
 	dcNamespace      = "http://purl.org/dc/elements/1.1/"
 	mediaNamespace   = "http://search.yahoo.com/mrss/"
@@ -414,13 +421,22 @@ const (
 	atomNamespace    = "http://www.w3.org/2005/Atom"
 )
 
+// normalizeNamespace reads the legacy vr namespace as the current one.
+func normalizeNamespace(space string) string {
+	if space == legacyVRNamespace {
+		return vrNamespace
+	}
+	return space
+}
+
 var knownPrefixes = map[string]string{
-	vrNamespace:      "vr",
-	itunesNamespace:  "itunes",
-	dcNamespace:      "dc",
-	mediaNamespace:   "media",
-	contentNamespace: "content",
-	atomNamespace:    "atom",
+	vrNamespace:       "vr",
+	legacyVRNamespace: "vr",
+	itunesNamespace:   "itunes",
+	dcNamespace:       "dc",
+	mediaNamespace:    "media",
+	contentNamespace:  "content",
+	atomNamespace:     "atom",
 }
 
 // scanPlurals examines all entries' extension elements and returns the set of
@@ -454,6 +470,15 @@ func collectExtensions(metadata map[string]any, extras []xmlAny, plurals map[str
 	if len(extras) == 0 {
 		return
 	}
+
+	// The legacy vr namespace is the same namespace as the current one, so it
+	// doesn't collide with it.
+	normalized := make([]xmlAny, len(extras))
+	for i, x := range extras {
+		x.XMLName.Space = normalizeNamespace(x.XMLName.Space)
+		normalized[i] = x
+	}
+	extras = normalized
 
 	// Detect local-name collisions across differing namespaces.
 	spacesByLocal := map[string]map[string]bool{}

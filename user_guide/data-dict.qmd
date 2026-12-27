@@ -55,12 +55,12 @@ The description comes before the one velocirepo writes, and the details after.
 Say what a project is when its id or name could mislead:
 
 ```toml
-[projects.tidyverse]
-github = "tidyverse/tidyverse"
-cran = "tidyverse"
+[projects.acmeverse]
+github = "acme/acmeverse"
+cran = "acmeverse"
 notes = """
-The tidyverse meta-package and the tidyverse/tidyverse repo, not a rollup of \
-all tidyverse packages."""
+The acmeverse meta-package and the acme/acmeverse repo, not a rollup of \
+all acmeverse packages."""
 ```
 
 Each project's notes become a glossary entry named after the project id.
@@ -71,15 +71,15 @@ When two projects track the same target, such as a website shared by the R and P
 
 ```toml
 [data_dict.keep.plausible]
-"shiny.posit.co" = "shiny-python"
+"widgets.acme.org" = "widgets-python"
 ```
 
 Mark a project whose targets are all copies, such as an old id kept for its history, with `duplicate_of`:
 
 ```toml
-[projects.shiny]
-github = "rstudio/shiny"
-duplicate_of = "shiny-r"
+[projects.widgets]
+github = "acme/widgets"
+duplicate_of = "widgets-r"
 ```
 
 This sets `canonical` in the `targets` table and builds the `deduplicated` filter. Until the config says, velocirepo guesses (the project with the most targets) and warns, and the dictionary has a `todo` for it. `velocirepo validate-projects` lists the shared targets without a keeper too.
@@ -109,7 +109,7 @@ Describe values of enum columns that velocirepo can't, such as the content types
 
 ```toml
 [data_dict.values.content.type]
-post = "a blog post on opensource.posit.co"
+post = "a blog post on acme.org"
 resource = "a talk, book or video listed on the site"
 ```
 
