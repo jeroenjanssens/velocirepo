@@ -8,11 +8,11 @@ import (
 	"strings"
 	"testing"
 
-	mcplib "github.com/mark3labs/mcp-go/mcp"
 	"github.com/jeroenjanssens/velocirepo/internal/config"
 	"github.com/jeroenjanssens/velocirepo/internal/source"
 	"github.com/jeroenjanssens/velocirepo/internal/store"
 	"github.com/jeroenjanssens/velocirepo/internal/testutil"
+	mcplib "github.com/mark3labs/mcp-go/mcp"
 )
 
 func TestHandleUpdateProjectReloadsConfig(t *testing.T) {

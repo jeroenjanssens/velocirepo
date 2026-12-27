@@ -7,10 +7,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/joho/godotenv"
 	"github.com/jeroenjanssens/velocirepo/internal/config"
 	"github.com/jeroenjanssens/velocirepo/internal/store"
 	"github.com/jeroenjanssens/velocirepo/internal/ui"
+	"github.com/joho/godotenv"
 	"github.com/spf13/cobra"
 )
 

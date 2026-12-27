@@ -11,7 +11,6 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mark3labs/mcp-go/mcp"
 	"github.com/jeroenjanssens/velocirepo/internal/badge"
 	"github.com/jeroenjanssens/velocirepo/internal/config"
 	"github.com/jeroenjanssens/velocirepo/internal/datadict"
@@ -21,6 +20,7 @@ import (
 	"github.com/jeroenjanssens/velocirepo/internal/store"
 	"github.com/jeroenjanssens/velocirepo/internal/version"
 	"github.com/jeroenjanssens/velocirepo/internal/views"
+	"github.com/mark3labs/mcp-go/mcp"
 )
 
 type handlers struct {
