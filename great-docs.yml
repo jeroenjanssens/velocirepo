@@ -4,6 +4,10 @@ repo: https://github.com/jeroenjanssens/velocirepo
 site_url: https://velocirepo.jeroenjanssens.com
 github_style: widget
 seo:
+  # Without this, great-docs points the canonical links, sitemap and
+  # robots.txt at jeroenjanssens.github.io/velocirepo/ (site_url isn't used)
+  canonical:
+    base_url: https://velocirepo.jeroenjanssens.com/
   default_description: "Track your open-source project's pulse across package registries, GitHub, and the web."
 
 user_guide:
